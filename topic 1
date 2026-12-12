@@ -1,0 +1,79 @@
+### topic 1
+
+INTRODUCTION TO DBMS
+
+1. What is DBMS?
+
+DBMS stands for Database Management System.
+
+DBMS is a software used to store, manage, update, delete and retrieve data from a database.
+
+2. What is Data?
+
+Data means raw facts and information.
+
+Examples:
+- Student Name
+- Roll Number
+- Age
+- Phone Number
+- Marks
+
+3. What is Database?
+
+A Database is an organized collection of data stored in one place.
+
+Example:
+A college stores student names, roll numbers, marks and attendance in a database.
+
+4. Why is DBMS Used?
+
+1. Data Storage - To store information.
+2. Data Retrieval - To search and access information.
+3. Data Updating - To modify existing information.
+4. Data Deletion - To remove unnecessary information.
+5. Data Security - To protect information.
+6. Data Sharing - To allow multiple users to access data.
+
+5. Applications of DBMS
+
+1. Banking - To maintain customer details and transactions.
+2. Education - To maintain student details, marks and attendance.
+3. Hospitals - To maintain patient details and medical records.
+4. Railway Reservation - To manage passenger details and ticket bookings.
+5. Online Shopping - To manage products, customers and orders.
+
+6. Examples of DBMS Software
+
+- MySQL
+- Oracle
+- PostgreSQL
+- Microsoft SQL Server
+- SQLite
+
+7. Advantages of DBMS
+
+1. Reduces data duplication.
+2. Improves data security.
+3. Provides easy data access.
+4. Maintains data consistency.
+5. Provides backup and recovery.
+6. Allows data sharing.
+
+8. Disadvantages of DBMS
+
+1. Installation and maintenance can be costly.
+2. Requires technical knowledge.
+3. Needs more storage and system resources.
+4. Database failure can affect multiple users.
+
+9. Difference Between Data, Database, DBMS and SQL
+
+Data - Raw facts and information.
+Database - Organized collection of data.
+DBMS - Software used to manage databases.
+SQL - Language used to communicate with relational databases.
+
+10. Conclusion
+
+DBMS is an important software used to store, organize and manage large amounts of data. It makes data management easier, faster and more secure. DBMS is widely used in banking, education, hospitals and many other fields.
